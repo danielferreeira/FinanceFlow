@@ -1,0 +1,7 @@
+# Telegram Bot Configuration
+# Obtenha o token em @BotFather no Telegram
+TELEGRAM_BOT_TOKEN=your_telegram_bot_token_here
+
+# Database Configuration
+# O banco de dados D1 será criado automaticamente pelo Wrangler
+# Não é necessário configurar nada aqui para o banco
